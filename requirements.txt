@@ -1,0 +1,8 @@
+streamlit
+boto3
+faiss-cpu
+langchain
+langchain-core
+langchain-community
+langchain-classic
+pypdf
